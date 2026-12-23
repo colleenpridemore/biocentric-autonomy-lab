@@ -1,0 +1,10 @@
+services:
+  bal-pages:
+    build: .
+    container_name: biocentric-autonomy-lab
+    ports:
+      - "8080:80"
+    volumes:
+      # Live-reload your HTML/CSS edits without rebuilding
+      - .:/usr/share/nginx/html:ro
+    restart: unless-stopped
