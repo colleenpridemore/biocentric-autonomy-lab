@@ -11,7 +11,7 @@ Outward-facing hub for the **BioCentric Autonomy Lab (BAL)**, bridging Relationa
 - **Relational Intelligence** — systems that preserve meaning, relationships, and human-centered context.
 - **Topological diagnostics** — using sheaf cohomology and Laplacian-energy verification to examine coherence, drift, and Sybil obstruction.
 - **OpenCog Hyperon / MeTTa** — exploring symbolic and logic-oriented approaches to autonomous systems.
-- **BioCentric governance** — protocols and governance experiments intended to support reversibility, stewardship, and co-evolution.
+- **BioCentric governance** — protocols and governance experiments intended to support the Reversibility Clause, stewardship, and co-evolution.
 
 ## Active portals
 
@@ -20,6 +20,7 @@ Outward-facing hub for the **BioCentric Autonomy Lab (BAL)**, bridging Relationa
 - [Keepsake Archive](https://archives.violetsitesystems.com/) — provenance artifacts and milestone records.
 - [Cognitive Security Agency](https://cognitivesecurity.agency/) — collaborative research into judgment and cognitive security.
 - [The Quest for AI](https://github.com/colleenpridemore/THE-QUEST-FOR-AI) — an all-ages cooperative narrative RPG about human-AI co-evolution.
+- [BGI Commons](https://bgicommons.org/) — collaborative commons for decentralized and beneficial general intelligence.
 - [Violet Site Systems](https://www.violetsitesystems.com/) — the broader architectural ecosystem around BAL.
 
 ## Local preview
@@ -28,6 +29,3 @@ With Docker Compose installed, preview the site locally:
 
 ```sh
 docker compose up --build
-```
-
-Then open <http://localhost:8080>.
