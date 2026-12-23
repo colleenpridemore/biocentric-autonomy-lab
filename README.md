@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="./IMG_20261021_155319_411.jpg" alt="BioCentric Autonomy Lab logo" width="360">
+</p>
+
 # BioCentric Autonomy Lab
 
 Outward-facing hub for the **BioCentric Autonomy Lab (BAL)**, bridging Relational Intelligence, sheaf-cohomology diagnostics, OpenCog Hyperon/MeTTa logic, and BioCentric governance ($BIOC) into open, verifiable research and living-room portals.
@@ -29,3 +33,4 @@ With Docker Compose installed, preview the site locally:
 
 ```sh
 docker compose up --build
+```
